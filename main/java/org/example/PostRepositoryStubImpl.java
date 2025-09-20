@@ -6,7 +6,7 @@ import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicLong;
 
-@Repository
+//@Repository
 public class PostRepositoryStubImpl implements PostRepository {
     private final Map<Long, Post> storage = new ConcurrentHashMap<>();
     private final AtomicLong idCounter = new AtomicLong(1);

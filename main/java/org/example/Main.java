@@ -5,7 +5,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class Main {
     public static void main(String[] args) {
         // отдаём список пакетов, в которых нужно искать аннотированные классы
-        final var context = new AnnotationConfigApplicationContext("org.example");
+        final var context = new AnnotationConfigApplicationContext(JavaConfig.class);
 
         // получаем по имени бина
         final var controller = context.getBean("postController");
@@ -15,7 +15,6 @@ public class Main {
 
         // по умолчанию создаётся лишь один объект на BeanDefinition
         final var isSame = service == context.getBean("postService");
-
 
     }
 }
